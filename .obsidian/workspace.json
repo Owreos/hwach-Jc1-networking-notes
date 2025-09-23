@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Markdown notes/Networks 1.md",
+                "file": "readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Networks 1"
+              "title": "readme"
             }
           }
         ]
@@ -166,8 +166,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "2459013c8918d3b7",
+  "active": "3a5903096707ebe0",
   "lastOpenFiles": [
+    "Markdown notes/Networks 1.md",
     "readme.md",
     "hwach-Jc1-networking-notes-Owrelelo.zip",
     "Markdown notes/Networks 4.md",
@@ -175,7 +176,6 @@
     "Markdown notes/Networks 2.md",
     "PDF notes/Networks 2.pdf",
     "PDF notes/Networks 3.pdf",
-    "Markdown notes/Networks 1.md",
     "! Pasted image 20250921202948.png.md",
     "readme.md.md",
     "network notes/Networks 2.md",

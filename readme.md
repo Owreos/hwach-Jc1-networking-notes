@@ -5,7 +5,7 @@ Yes, READMEs can be boring… but here’s one anyways.
 
 All notes are compiled by [Owreos](https://github.com/Owreos) and polished with a little help from **GP-Tutor** (I’ve proofread everything about three times and many thanks to Victor for helping me spot issues as well, but if you spot anything missing, let me know ).
 You’re free to use these notes however you like:
-- 📂 Open a new vault in **Obsidian.md** with this folder
+- 📂 Open a new vault in [**Obsidian.md**](https://obsidian.md/) with this folder
 - 📑 Import them into **Google Docs** (images may not carry over)
 - 📖 Or simply read through the PDFs I’ve provided!
 ---
