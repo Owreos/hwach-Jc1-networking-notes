@@ -13,15 +13,42 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "readme.md",
+                "file": "Markdown notes/Networks 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "readme"
+              "title": "Networks 1"
+            }
+          },
+          {
+            "id": "21308ad40446c92e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Markdown notes/Networks 4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Networks 4"
+            }
+          },
+          {
+            "id": "30270acb8cf18613",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Markdown notes/assets/Pasted image 20251002190306.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20251002190306"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -53,7 +80,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "routing",
+                "query": "DNS",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -166,22 +193,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "3a5903096707ebe0",
+  "active": "21308ad40446c92e",
   "lastOpenFiles": [
-    "Markdown notes/Networks 1.md",
-    "readme.md",
-    "hwach-Jc1-networking-notes-Owrelelo.zip",
-    "Markdown notes/Networks 4.md",
-    "Markdown notes/Networks 3.md",
-    "Markdown notes/Networks 2.md",
-    "PDF notes/Networks 2.pdf",
+    "PDF notes/Networks 4.pdf",
     "PDF notes/Networks 3.pdf",
+    "Markdown notes/Networks 3.md",
+    "PDF notes/Networks 2.pdf",
+    "Markdown notes/Networks 2.md",
+    "Markdown notes/assets/Pasted image 20251007100911.png",
+    "Markdown notes/assets/Pasted image 20251007100902.png",
+    "Markdown notes/Networks 4.md",
+    "Markdown notes/Networks 1.md",
+    "Markdown notes/assets/Pasted image 20251002191255.png",
+    "Markdown notes/assets/Pasted image 20251002190323.png",
+    "Markdown notes/assets/Pasted image 20251002190306.png",
+    "Markdown notes/assets/Pasted image 20251002190301.png",
+    "Markdown notes/assets",
+    "PDF notes/Networks 1.pdf",
+    "readme.md",
+    "owrelel networking notes.zip",
+    "hwach-Jc1-networking-notes-Owrelelo.zip",
     "! Pasted image 20250921202948.png.md",
     "readme.md.md",
     "network notes/Networks 2.md",
     "Markdown notes",
-    "PDF notes/Networks 1.pdf",
-    "PDF notes/Networks 4.pdf",
     "PDF notes"
   ]
 }

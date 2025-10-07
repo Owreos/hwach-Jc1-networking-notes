@@ -14,21 +14,25 @@
   * Recipient host performs the same calculation and accepts the packet if it is correct.
 
 ### Sender Process
-![[Pasted image 20250921202658.png]]
+
+ ![[Pasted image 20251007100911.png]]
+
 1. Packet is divided into *k* sections of *n* bits each.
-2. Added together using **one’s complement arithmetic**.
-3. Result is complemented to form the checksum.
+2. All data undergoes one's compliment arithmetic, where the the data is summed and any overflow is wrapped.
+3. Added together using **one’s complement arithmetic**.
+4. Result is complemented(bits flipped) to form the checksum.
 
 ### Recipient Process
 
 1. Received packet (k sections of n bits) undergoes the same process as the sender.
-2. If the final result = `0`, the packet is accepted.
+2. result of arithmetic is added to checksum and complemented
+3. If the final result = `0`, the packet is accepted.
 
 **One’s Complement Arithmetic**
 
+
 * Binary addition, but the carry out of the most significant bit is wrapped around and added back into the least significant bit.
 ![[Pasted image 20250921202948.png]]
-
 ---
 
 ## IP Header and Checksum
@@ -311,3 +315,4 @@
 
 ![[assets/Pasted image 20250921212212.png]]
 ![[assets/Pasted image 20250921212227.png]]
+![[Pasted image 20251002190323.png]]

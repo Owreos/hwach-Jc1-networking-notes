@@ -90,7 +90,7 @@ Each layer receives the same object sent by the corresponding layer at the sourc
 
 - Limited scalability.
 - Resource-intensive.
-- Prone to failure.
+- Inefficient
 - Some latency.
 
 ---

@@ -510,3 +510,5 @@ Every host in TCP/IP networks needs a **unique address** for host-to-host delive
 - Written in **hexadecimal form** (32 hex digits).
     
     - Example:
+
+![[Pasted image 20251002191255.png]]
